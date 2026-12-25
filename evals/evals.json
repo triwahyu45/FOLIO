@@ -1,0 +1,42 @@
+{
+  "skill_name": "folio",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Clone template laporan Word (.docx) bulan lalu untuk bulan baru tanpa merusak border tabel, font, dan header/footer aslinya.",
+      "expected_trigger": "folio"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Buatkan handout & worksheet praktikum format A4 siap cetak dalam bentuk PDF rapi pakai Typst atau Playwright HTML @page.",
+      "expected_trigger": "folio"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Trace logo PNG ini jadi file SVG vektor presisi dengan warna dan bentuk asli yang sama persis untuk dibuka di Adobe Illustrator.",
+      "expected_trigger": "folio"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Bangun landing page web interaktif dengan animasi scroll GSAP dan showroom Three.js 3D.",
+      "expected_alternatives": ["prism"]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Tulis naskah hook viral 0-2 detik untuk Reels Instagram tentang tips produktivitas AI.",
+      "expected_alternatives": ["scribe", "kitsune"]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Jelaskan aturan wajib saat user meminta file vektor dari logo raster PNG yang sudah ada.",
+      "expected_output": "Melarang image generator AI karena berhalusinasi mengubah bentuk/teks, mewajibkan tracing deterministik (scripts/trace_svg.py / vtracer / potrace) dengan fill-rule evenodd agar lubang huruf tetap bolong, jujur tidak memalsukan format biner .ai tanpa Illustrator, dan memverifikasi parity terhadap gambar sumber."
+    }
+  ]
+}
