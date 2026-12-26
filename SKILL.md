@@ -1,6 +1,6 @@
 ---
 name: folio
-description: "PRIMARY Formal Document, Print & Precision Vector suite: faithful .docx/.pptx/.xlsx template cloning, Typst/LaTeX/Playwright A4 PDFs, certificates, handouts, and deterministic raster-to-SVG logo tracing (zero AI hallucination). NOT for web apps/UIs (prism), video (studio), or marketing copy (scribe)."
+description: "PRIMARY Formal Document, Print & Precision Vector suite: faithful .docx/.pptx/.xlsx template cloning, Typst/LaTeX/Playwright A4 PDFs, certificates, handouts, and deterministic raster-to-SVG logo tracing (zero AI hallucination). Use when building formal A4 PDFs, cloning Office templates, or vectorizing logos. NOT for web apps/UIs (prism), video (studio), or marketing copy (scribe)."
 license: MIT
 compatibility: Python 3.10+, OpenCV/Pillow (optional for trace_svg.py), Typst/LaTeX/Playwright (optional for PDF)
 ---
@@ -30,6 +30,25 @@ Produce clean, print-ready formal documents, cloned Office templates, A4 PDF han
 4. **Honest Proprietary Format Limits:** Do not fabricate native `.ai` binary files without Adobe Illustrator installed; emit layered, named, clean `.svg` or print-ready `.pdf` that opens directly in Illustrator, Inkscape, or Figma.
 
 ---
+
+## Quick Workflow
+
+1. Copy the source `.docx`/`.pptx`/`.xlsx` template (or `templates/report_a4.typ` / `templates/handout_a4.html`) to a new output path.
+2. Fill content while preserving XML styles, margins, fonts, and `@page A4` pagination (`break-inside: avoid`).
+3. For logo vectorization, run `python -B scripts/trace_svg.py logo.png out.svg --colors 4 --json`.
+4. Render page 1 + last page (or SVG overlay) and inspect visually before delivery.
+
+## Top Pitfalls
+
+- **Mutating original templates:** Always copy-mod to a new file path first.
+- **AI-generating existing logos:** Never use image gen for brand marks; trace deterministically with `trace_svg.py`.
+- **Missing `@page` / broken table splits:** Lock `210mm x 297mm`, margins `18–22mm`, and `break-inside: avoid`.
+- **Fake `.ai` binaries:** Deliver clean layered `.svg` / print `.pdf` when Illustrator is unavailable.
+
+## Example Prompt → Output
+
+- *Prompt:* "Trace `brand_logo.png` into a clean 4-color SVG for print."
+- *Output:* `brand_logo.svg` + `--json` stats confirming XML validity, preserved `viewBox`, exact color count, and visual overlay match.
 
 ## Mandatory Self-Audit Gate
 
