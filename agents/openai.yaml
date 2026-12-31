@@ -1,0 +1,4 @@
+interface:
+  display_name: "FOLIO"
+  short_description: "Clone office templates, lay out A4 print reports, and trace exact SVGs."
+  brand_color: "#2563EB"
