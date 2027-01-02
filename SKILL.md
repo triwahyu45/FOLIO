@@ -1,6 +1,6 @@
 ---
 name: folio
-description: "PRIMARY Formal Document, Print & Precision Vector suite: faithful .docx/.pptx/.xlsx template cloning, Typst/LaTeX/Playwright A4 PDFs, certificates, handouts, and deterministic raster-to-SVG logo tracing (zero AI hallucination). Use when building formal A4 PDFs, cloning Office templates, or vectorizing logos. NOT for web apps/UIs (prism), video (studio), or marketing copy (scribe)."
+description: "PRIMARY Formal Document, Print & Precision Vector suite: .docx/.pptx/.xlsx template cloning, Typst/LaTeX/Playwright A4 PDFs, certificates, handouts, and deterministic raster-to-SVG tracing. Use for formal A4 PDFs, Office cloning, or clean logo vectorizing. NOT for web UIs (prism), video (studio), or copy (scribe)."
 license: MIT
 compatibility: Python 3.10+, OpenCV/Pillow (optional for trace_svg.py), Typst/LaTeX/Playwright (optional for PDF)
 ---
